@@ -1,4 +1,5 @@
 | Code | Description |
+| ---- | ----------- |
 | ACCL | ACCEPTANCE LETTER |
 | ADV | ADVANCE |
 | AFFD | AFFIDAVIT |
